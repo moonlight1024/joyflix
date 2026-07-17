@@ -14,6 +14,7 @@ import { SiteProvider } from '../components/SiteProvider';
 import { ThemeProvider } from '../components/ThemeProvider';
 import ThemeStatusBar from '../components/ThemeStatusBar';
 import { headers } from 'next/headers'; // 导入 headers
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -130,6 +131,7 @@ export default async function RootLayout({
             <GlobalErrorIndicator />
           </SiteProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
